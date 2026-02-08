@@ -119,7 +119,7 @@ class HomeScreen extends StatelessWidget {
         ),
       ),
       bottomNavigationBar: const CustomBottomNavBar(),
-      floatingActionButton: const CustomFAB(),
+      floatingActionButton: const CenterFAB(),
       floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
     );
   }
